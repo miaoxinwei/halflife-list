@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: RA0wO9GneMyifG73pWGsDw
+! Checksum: V8kvPmSrFhslN1LhxD0Z8g
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202611301445
-! Last Modified: 2026年11月30日 14:45
+! Version: 202612010918
+! Last Modified: 2026年12月01日 09:18
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1465,6 +1465,8 @@ newduba.cn###jq_youxi
 ||r3qyp7j9t4.com^
 ||e9569c4ylc.com^
 ||injsbwqug6.com^
+||vptosc3zro.com^
+||hh0vv1yh7i.com^
 ||p8v8ww8rs.com^
 ||mmawgksv3.com^
 ||7kyqz7yew.com^
@@ -10239,6 +10241,8 @@ meijutt.*/js/pcjs/
 ||yxxq59.cc/static/images/ads/
 ||qzhyc.com.cn/g.
 ||jgwxs.com/images/sim.
+||dalao.net/lunbo/lbgj.
+||dalao.net/ggcj/ads.
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
 mousetester.cn##.sb
@@ -21616,7 +21620,6 @@ m.babytree.com##script + a[class]
 /InsightTrk/tracker.do?
 /insitemetrics/uRMJ/ujutilv2sll.js
 /instantpage.js
-/instart.js
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
@@ -22751,7 +22754,6 @@ m.babytree.com##script + a[class]
 /tc_analytics.min.js
 /tccl.min.js
 /tck/gif/*
-/teal-comscore-
 /teal-gcianalytics-
 /TeaLeaf.js
 /tealeaf.min.js
@@ -22854,6 +22856,7 @@ m.babytree.com##script + a[class]
 /track_pixel?
 /track_proxy?
 /track_stat?
+/track_ua.gif?
 /track_video.php?id=
 /track_visit.js
 /track_visit?
@@ -22884,7 +22887,6 @@ m.babytree.com##script + a[class]
 /tracking/airdog
 /tracking/common.html
 /tracking/cookies?
-/tracking/digitaldata.js
 /tracking/events/*
 /tracking/events?
 /tracking/freewheel/*
@@ -22906,7 +22908,6 @@ m.babytree.com##script + a[class]
 /tracking?referrer
 /Tracking?t=
 /tracking?vs=
-/tracking_id_
 /tracking_pixel
 /tracking_unitary/*
 /trackingApi?type=
@@ -22915,8 +22916,6 @@ m.babytree.com##script + a[class]
 /trackingCode.js
 /trackingcookies.
 /trackingDTM.js
-/trackingEventsBlocks/*
-/trackingFooter.js
 /trackingGA.js
 /TrackingHandler.js
 /trackingheader.js
@@ -23231,7 +23230,6 @@ m.babytree.com##script + a[class]
 /wtrack?event=
 /wup?cid=
 /wwwcount.cgi?
-/wxhawkeye.js
 /wysistat.js
 /x.gif?
 /x0k461/e6c1b/xc9
@@ -23290,6 +23288,7 @@ m.babytree.com##script + a[class]
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
+://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://elqtrk.
 ://fallback.*/collector
@@ -28775,6 +28774,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdnma.com/apps/capture.js
 ||cdnplanet.com/static/rum/rum.js
 ||cdns.brsrvr.com^
+||cdnweb.aoscdn.com/wxhawk.js
 ||cdp.sph.com.sg/activation/activation.js
 ||ceros.com/a?data
 ||cert.tryggehandel.net/ping
@@ -35054,6 +35054,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tracking.shopstyle.com^
 ||tracking.unrealengine.com^
 ||tracking.wallapop.com^
+||tracking.wellhub.com^
 ||trackr.vivenu.com^
 ||tradingview-widget.com/static/bundles/embed/snowplow-embed-widget-tracker.$script
 ||tradingview.com/ping
@@ -71401,6 +71402,8 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||ens.tagblatt.ch^
 ||epimetheus.navigator.web.de^
 ||epochtimes.de/epoch-mp/epoch_mp.min.js
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||eum.instana.rewe-group.com^
 ||event-collector.prd.data.s.joyn.de^
 ||events.limango.com^
