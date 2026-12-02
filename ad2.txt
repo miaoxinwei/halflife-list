@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: 4N8VxUZnhuwfbAl++8Kfrg
+! Checksum: M59DQtqL3x2ucPIklyIvZw
 ! Title: CJX's AdFilters
 ! Expires: 12 hours
-! Version: 202612010918
-! Last Modified: 2026年12月01日 09:18
+! Version: 202612020928
+! Last Modified: 2026年12月02日 09:28
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance
 ! 仅合并规则，未做其余任何处理
@@ -1459,6 +1459,22 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||a2qdbb2eoa.com^
+||5fth4fidc4.com^
+||5pziu06m3k.com^
+||yxgpywaskxbogz.com^
+||multinomial25.com^
+||9gq160veo.com^
+||multiply06.com^
+||aqu61vxb4.com^
+||htsqbw.com^
+||shkxmeeweunguz.com^
+||fnrx51ueo.com^
+||ykevhhz9x.com^
+||i82jic36v.com^
+||6x0gmnmz4.com^
+||7hls4nizt.com^
+||fly0g99vw.com^
 ||operator65.com^
 ||rfi50ystf0.com^
 ||58nr3b795t.com^
@@ -10243,6 +10259,7 @@ meijutt.*/js/pcjs/
 ||jgwxs.com/images/sim.
 ||dalao.net/lunbo/lbgj.
 ||dalao.net/ggcj/ads.
+||qvpublish.com/imp.
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
 mousetester.cn##.sb
