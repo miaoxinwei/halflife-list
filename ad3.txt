@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: cgycy8L9+9QkyjeQ3RKZ1w
+! Checksum: eSmm1smfD4N1hUlBtkIQKA
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612020928
-! Last Modified: 2026年12月02日 09:28
+! Version: 202612031428
+! Last Modified: 2026年12月03日 14:28
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1459,11 +1459,21 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||aar2axdd3.com^
+||qfc8iw6zn.com^
+||45myi5mxf.com^
+||wondering12.com^
+||wackighuqaposf.com^
 ||a2qdbb2eoa.com^
 ||5fth4fidc4.com^
 ||5pziu06m3k.com^
 ||yxgpywaskxbogz.com^
 ||multinomial25.com^
+||jp3a3a6nzf.com^
+||s038i8oe9r.com^
+||kiuys812v6.com^
+||te4k34oqgm.com^
+||28fszdygm6.com^
 ||9gq160veo.com^
 ||multiply06.com^
 ||aqu61vxb4.com^
@@ -20985,6 +20995,7 @@ m.babytree.com##script + a[class]
 /CofinaHits.js
 /cogi-etracker.js
 /cohesion-latest.min.js
+/cohesion-tpo.min.js
 /cohesion/xs2.html
 /coinhive.min.js
 /coinimp-cache/*
@@ -26343,6 +26354,7 @@ omni.soundestlink.com$image
 ||siteapps.com^$third-party
 ||sitebro.com^$third-party
 ||sitebro.net^$third-party
+||sitebuilderanalytics.com^$third-party
 ||sitecompass.com^$third-party
 ||siteimprove.com^$third-party
 ||siteimproveanalytics.com^$third-party
@@ -28501,6 +28513,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||app.octaneai.com/get_analytics_engine/
 ||app.opmnstr.com/v2/geolocate/
 ||app.optibase.io^
+||app.overcentric.com/api/events
 ||app.partnerboost.com/brand/track.2.0.min.js
 ||app.pendo.io/data/$image
 ||app.planhat.com/analytics/plantrack.min.js
@@ -28650,6 +28663,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||beacon.sojern.com^
 ||beacon.viafoura.io^
 ||beacon.webpresence.work^
+||beacons-wbd.mediamelon.com^
 ||beacons.mediamelon.com^
 ||beam.mjhlifesciences.com^
 ||beamanalytics.b-cdn.net^
@@ -28774,6 +28788,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.polarbyte.com^
 ||cdn.prod.euid.eu^
 ||cdn.ravm.tv^
+||cdn.rvohealth.com/cohesion/
+||cdn.rvohealth.com/preamp/api/v1/decisions
 ||cdn.seonintelligence.com^
 ||cdn.signalfx.com/o11y-gdi-rum/
 ||cdn.skypack.dev/uuid
@@ -28994,6 +29010,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||convertkit.com^*/visit
 ||cookie-guard-erdee.ey.r.appspot.com^
 ||cookiechimp.com/api/v1/visitors
+||cookies-data.onetrust.io/cfw/cmp/v1/session
 ||cookies.livepartners.com^
 ||cookiex.ngd.yahoo.com^
 ||copyrightcontent.org/e/
@@ -30006,6 +30023,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||native-ads-events-api2.c4s-rd.services^
 ||navattic.com/api/events/
 ||naver.net/wcslog.js
+||navi.rvohealth.com/rum?
 ||navlink.com/__utmala.js
 ||nbcudigitaladops.com/hosted/housepix.gif
 ||nbcudigitaladops.com/hosted/util/geo_data.js
@@ -30578,6 +30596,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sitebooster.com/sb/wix/p?$third-party
 ||sitecorecloud.io/v1/events/
 ||sitefinity.com/collect/
+||siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php
 ||sitescdn.net/ytag/ytag.min.js
 ||skeepers.io/data/collect
 ||skypack.dev/@amplitude/
@@ -33181,6 +33200,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assemblymag.com/4f8s/
 ||asset.d5techs.com/script/track.min.js
 ||asset.d5techs.com/script/utm.min.js
+||assets.alicdn.com/g/awsc/fireyejs/$script,domain=chat.qwen.ai
 ||assets.aliexpress-media.com/g/AWSC/*/collina.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/AWSC/*/fireyejs.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/awsc/webumid/
@@ -34765,6 +34785,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||startpage.com/sp/atq/ep2/sodar/sodar2.js
 ||startpage.com/sp/dplpxs?
 ||startpage.com/sp/jst
+||startuphub.ai/api/discover/track
+||startuphub.ai/api/track/
 ||starzplay.com/resources/js/analytics.js
 ||stat.pubhtml5.com^
 ||stat.tildacdn.com^
@@ -72587,6 +72609,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||sat.sanoma.fi^
 ||sliponline.nl/tracker/
 ||sst.babypark.nl^
+||sst.koelewijn.nl^
 ||sst.vrijopnaam.nl^
 ||statistiek.rijksoverheid.nl^
 ||stats.fd.nl^
