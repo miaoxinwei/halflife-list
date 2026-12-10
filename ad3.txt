@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: 5iaJj0WG8o+617DHqE0V3A
+! Checksum: 2as8fyYiRxdgGo3FpbnaDQ
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612100407
-! Last Modified: 2026年12月10日 04:07
+! Version: 202612102127
+! Last Modified: 2026年12月10日 21:27
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1469,6 +1469,9 @@ newduba.cn###jq_youxi
 ||610ci4yu5.com^
 ||08heb61d3.com^
 ||usv1go6q0.com^
+||smashing64.com^
+||gkhvwn.com^
+||9e09x6pgkh.com^
 ||7p03iazo3n.com^
 ||28bwhny67o.com^
 ||sticking09.com^
@@ -10342,6 +10345,8 @@ meijutt.*/js/pcjs/
 ||dalao.net/lunbo/lbgj.
 ||dalao.net/ggcj/ads.
 ||qvpublish.com/imp.
+||dell.com^$domain=kmh001.com
+||kmh001.com/images/ad/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
 mousetester.cn##.sb
@@ -29576,6 +29581,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||glam.com^*/log.act?
 ||gleam.io/seen?
 ||gleam.io^$script,third-party
+||global.ketchcdn.com/web/v2/log?
 ||global.localizecdn.com/api/lib/*.gif?
 ||global.ssl.fastly.net/native/
 ||globale-analytics-sdk.global-e.com^
@@ -30629,6 +30635,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sdk.stackup-ai.com/collect
 ||sdrive.skoda-auto.com^
 ||sdtagging.azureedge.net^
+||search-api.fie.future.net.uk/send_metrics
 ||searchcompletion.com/BannerHandler.ashx
 ||searchrys.com/dot.php
 ||searchunify.com/analytics/suanlytics.png
@@ -33636,6 +33643,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||dd.nytimes.com^
 ||dd.reuters.com^
 ||dd.viator.com^
+||dd.vinted.lt^
 ||ddome-tag.blablacar.com^
 ||dealdash.com/tracker-json
 ||dealnews.com/lw/ul.php
@@ -34137,6 +34145,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||jzq915.playmobil.com^
 ||k.p-n.io/event-stream
 ||k.qwant.com^
+||k7v3q2.vinted.com^
 ||kaggle.com/api/i/diagnostics.MetricsService
 ||kansascity.com/nyb-zsooli/
 ||kape.dataplane.rudderstack.com^
@@ -34227,6 +34236,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||logging.api.intuit.com^
 ||loglady.kiwi.com^
 ||logofa.st/js/script.js
+||logs-ingress.svc.vinted.com^
 ||logs.hotstar.com^
 ||logs.naukri.com^
 ||logs.netflix.com^
@@ -34302,6 +34312,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||metacrawler.com/pingback
 ||metis.truecaller.com^
 ||metrics-a.wbx2.com^
+||metrics-ingress-web.svc.vinted.com^
 ||metrics.audius.co^
 ||metrics.bangbros.com^
 ||metrics.camsoda.com^
@@ -34318,6 +34329,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||metrics.syf.com^
 ||metrics.ted.com^
 ||metrics.th.gl^
+||metrics.vinted.lt^
 ||metricsishare.rediff.com^
 ||metro.co.uk/base/rta/
 ||metro.co.uk/cvx/client/sync/fpc?
@@ -34899,6 +34911,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stat.tildacdn.com^
 ||stat.turb.pw^
 ||stat.vulkanvegas.com^
+||static-assets.vinted.com/datadome/
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
 ||statista.com/data/ptm.gif
 ||statistics.darkreader.app^
