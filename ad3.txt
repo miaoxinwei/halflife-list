@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: jZyGvz0+u7zXNhMh3p/VoA
+! Checksum: zNbkPPlpzHxJYTPZr3vfyg
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612132003
-! Last Modified: 2026年12月13日 20:03
+! Version: 202612141524
+! Last Modified: 2026年12月14日 15:24
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1460,11 +1460,20 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||dzpk40da28.com^
+||40c0tbqi5f.com^
 ||xxrcueex1.com^
 ||e5er9tfyh.com^
 ||represent27.com^
 ||ft114i56v.com^
 ||rnzmwexic.com^
+||cfq892pkj.com^
+||p7kgoxrho.com^
+||ehkyqsuth.com^
+||3yj762zel0.com^
+||ii632z81q4.com^
+||reception88.com^
+||rrunion.com^$third-party
 ||ycrzo5n1vj.com^
 ||restroom23.com^
 ||2q09zlupl7.com^
@@ -10366,6 +10375,7 @@ meijutt.*/js/pcjs/
 ||kmh001.com/images/ad/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+91porna.com##.ssp-layout
 mousetester.cn##.sb
 mousetester.cn##.promos
 wenshushu.cn##.not-tree > .mer-item
@@ -20884,6 +20894,7 @@ m.babytree.com##script + a[class]
 /b/stats?
 /ba_tracking.js
 /baiduStatistics.js
+/baker?dtstmp=
 /banalytics.js
 /base/es5/bundle.js
 /base/es6/bundle.js
@@ -30810,6 +30821,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stats.datahjaelp.net^
 ||stats.edicy.com^
 ||stats.esecured.net^
+||stats.ext.v35.us^
 ||stats.externulls.com^
 ||stats.externulls.com^$domain=beeg.com
 ||stats.flixhq.live^
@@ -31439,6 +31451,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||websdk.appsflyer.com^
 ||websdk.appsflyersdk.com^
 ||webservices.websitepros.com^
+||webstats.ghostbuster.ai^
 ||webstats.thaindian.com^
 ||websuccess-data.com/tracker.js
 ||webtrack.chd01.com^
@@ -72801,6 +72814,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||rac.ruutu.fi^
 ||rantapallo.fi/s/redirect/tracking?
 ||stat.mtv3.fi^
+||stats.eprice.fi^
 ||stats.fonecta.fi^
 ||teamtailor.com/pageview
 ||ts.fi/Statistics/Log$image
