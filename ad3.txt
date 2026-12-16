@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: IkTKP09K8ho13lbp5fHzjQ
+! Checksum: mkIJfEB0mUwIru9RcrI58Q
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612161339
-! Last Modified: 2026年12月16日 13:39
+! Version: 202612170047
+! Last Modified: 2026年12月17日 00:47
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1463,6 +1463,8 @@ newduba.cn###jq_youxi
 ||xunlaot.com^
 ||fznmt5c71b.com^
 ||uzsp2p4ca8.com^
+||jj0vthns6k.com^
+||oh4jvaxpas.com^
 ||xlppzplwridpru.com^
 ||l7n5uc7at.com^
 ||prescription64.com^
@@ -23919,6 +23921,7 @@ _WebVitalsReporter_
 /tracking/email.php
 /trcksp.
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -24033,6 +24036,7 @@ omni.soundestlink.com$image
 ||btloader.com^
 ||bx-cloud.com^
 ||bxtag.com^
+||bydata.com^
 ||bydst.com^
 ||bytes.media^
 ||c-stat.eu^
@@ -26870,6 +26874,7 @@ omni.soundestlink.com$image
 ||verticalscope.com^$third-party
 ||verticalsearchworks.com^$third-party
 ||vertster.com^$third-party
+||vettafi.com^$third-party
 ||video.oms.eu^$third-party
 ||videoamp.com^$third-party
 ||videos.oms.eu^$third-party
@@ -34789,6 +34794,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||rta2.metro.co.uk^
 ||rta2.newzit.com^
 ||rtds.progressive.com^
+||rudtrack.theepochtimes.com^
 ||rum.api.intuit.com^
 ||rum.battle.net^
 ||rum.cdnpure.com^
@@ -35050,6 +35056,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stubhub.com/a/icph
 ||stytch.com/sdk/v1/events
 ||suaurl.com/adblock/js/smarttag.js
+||subsapi.epoch.cloud/db/senddata
 ||substrate.office.com/search/api/v1/events
 ||sudokupad.app/api/event
 ||sumsub.com/api/tunnel/
