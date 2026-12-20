@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: Jm8AQN8GhUO51qzLaMr6Sw
+! Checksum: jxgK+YpS40rs9Zu4CmOHEQ
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612201157
-! Last Modified: 2026年12月20日 11:57
+! Version: 202612201944
+! Last Modified: 2026年12月20日 19:44
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1460,11 +1460,14 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||8ftw3tdxgs.com^
 ||nauseated06.com^
 ||hr9ybtxgwv.com^
 ||isrh8hj675.com^
 ||5ez1vpzobv.com^
 ||tobjobbnmi.icu^
+||rt6zaunou7.com^
+||dsaki8cere.com^
 ||mjcnps2nd.com^
 ||xe9plzebu.com^
 ||9ckex7lxg.com^
@@ -33275,6 +33278,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||analytics-proxy.springboard.com^
 ||analytics-server.arras.cx^
 ||analytics-tracking.meetup.com^
+||analytics-v2.eip.telegraph.co.uk^
 ||analytics-wcms.joins.net^
 ||analytics-zone-1.api.leadfamly.com^
 ||analytics.3c5.com^
@@ -33478,6 +33482,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||blockworks.co/_vercel/insights/
 ||blue.nbc4i.com^
 ||bmoharris.com/www/assets/analytics/loader.js
+||bmwblog.com/1MvdRufwopDv.js
 ||boldin.com/rails/arrival
 ||bonprix.*/ajax/landmarks/
 ||bonprix.*/ajax/marketing-parameters/
@@ -33778,6 +33783,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||domaintools.com/buffer.pgif?
 ||dominos.co.uk/qRgAwS/
 ||dotesports.com/sp.js
+||download.amd.com/js/analytics/analyticscore-min.js
 ||dp.shoprunner.com^
 ||dribbble.com/client_app/events
 ||dribbble.com/client_app/screenshot_boost_ad_events
