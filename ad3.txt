@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: RT/E1UY+LMaSdyU/zPIJdQ
+! Checksum: Cv5U+Vm9u1ST3XC+fZV1pg
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612232115
-! Last Modified: 2026年12月23日 21:15
+! Version: 202612240638
+! Last Modified: 2026年12月24日 06:38
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1460,10 +1460,15 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||t763tnrfrj.com^
+||likfyuha1h.com^
 ||pdzbn1oe3.com^
 ||w9ogmsbey.com^
 ||literate35.com^
 ||j5pqggnjc.com^
+||199taiirg.com^
+||vyjpuhny.com^
+||csagy26co.com^
 ||minimum75.com^
 ||muagcoqppa.com^
 ||if5m4go0d1.com^
@@ -32406,6 +32411,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.datamanager.co.kr/0/tcsdm.js
 ||cdn.onetag.co.kr/0/tcs.js
 ||cm-exchange.toast.com^
+||collect.daangn.com^
 ||dadispapi.gmarket.co.kr^
 ||dco.coupang.com^
 ||dtr-onsite-feed.datarize.ai^
@@ -74176,9 +74182,12 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||zinro.net/m/log.php
 !---------- Korean ----------
 @@||naver.net/wcslog.js$domain=fragpunk.com|m.tv.naver.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||ssl.pstatic.net/sstatic/sdyn.js$script,domain=search.naver.com
 !---------- Latvian ----------
 @@||gemius.pl/gplayer.js$script,third-party
+!---------- Croatian --------
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 !---------- Macedonian ----------
 @@||motika.com.mk/wp-content/plugins/ajax-hits-counter/display-hits.rapid.php$~third-party
 !---------- Norwegian ----------
