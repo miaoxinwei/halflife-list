@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: ArzlIJa5ZrBK8p7oNvh4xA
+! Checksum: He6JbJgEubxB2nSmx8hefg
 ! Title: CJX's AdFilters
 ! Expires: 12 hours
-! Version: 202612251257
-! Last Modified: 2026年12月25日 12:57
+! Version: 202612252113
+! Last Modified: 2026年12月25日 21:13
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance
 ! 仅合并规则，未做其余任何处理
@@ -1460,8 +1460,11 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||qnsp9xns4.com^
+||6mwc5wtep.com^
 ||lrk5mekhb.com^
 ||ff9nqlpgk.com^
+||pbopfayp3.com^
 ||63wtvn4rt3.com^
 ||gfjfgl3cc6.com^
 ||occ4gaa8on.com^
@@ -10100,6 +10103,8 @@ meijutt.*/js/pcjs/
 ||kmh001.com/images/ad/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
 169bbs.com##.wp[style="width:1200px;"]
 91porna.com##.ssp-layout
