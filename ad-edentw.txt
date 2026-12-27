@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: L+WVoeKSmgA1gHrLF+jmxw
+! Checksum: pZEZNKHAfRERtD+Pr4FW2w
 ! Title: edentwCustom
 ! Expires: 12 hours
-! Version: 202612271243
-! Last Modified: 2026年12月27日 12:43
+! Version: 202612272047
+! Last Modified: 2026年12月27日 20:47
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -556,6 +556,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||airyfalcon.info^
 ||airygarden.com^
 ||airyorchid.com^
+||airypotato.me^
+||airypotato.org^
 ||airyturtle.me^
 ||alarmeddrag.com^
 ||alderdesk.site^
@@ -747,6 +749,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||calmantler.com^
 ||calmcactus.pro^
 ||calmjacket.com^
+||calmorchid.info^
 ||camelwaterfall.com^
 ||candidpick.com^
 ||capablearea.com^
@@ -1070,6 +1073,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||forrepresentzen.com^
 ||forsweareven.com^
 ||founderyet.com^
+||freshalpaca.com^
 ||freshcoffee.info^
 ||freshcoffee.pro^
 ||freshporch.info^
@@ -1277,6 +1281,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||livelyalmond.com^
 ||livelycanoe.com^
 ||livelydonut.biz^
+||llamabamboo.pro^
 ||loader.crosswordsolver.com^
 ||loader.cruciverba.it^
 ||loader.gutefrage.net^
@@ -1340,6 +1345,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||mantabreeze.biz^
 ||mantavalley.me^
 ||maplecoral.com^
+||marblemoon.info^
 ||marblemoss.info^
 ||marigoldgarden.biz^
 ||marlowdocs.website^
@@ -1491,6 +1497,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||playfulcabin.pro^
 ||playfulglove.com^
 ||playfulharbor.info^
+||playfulpepper.com^
 ||pleasantalpaca.com^
 ||pleasantmelon.pro^
 ||pleasantocean.com^
@@ -1546,6 +1553,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||rabbitbloom.com^
 ||rabbitcloud.info^
 ||rabbitplant.com^
+||rabbitpond.mobi^
 ||rabbitquartz.com^
 ||raccoonrain.com^
 ||radiantack.com^
@@ -1574,6 +1582,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||reliablepapaya.com^
 ||reliableparrot.biz^
 ||reliableparrot.tech^
+||reliableraven.pro^
 ||resourcelow.com^
 ||rewardingfill.com^
 ||ridgerainstorm.com^
@@ -1619,6 +1628,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||sharkdrizzle.com^
 ||sheepheath.me^
 ||sheepplant.com^
+||sheepsea.com^
 ||sheeptulip.com^
 ||shellleaf.com^
 ||shield.knowt.com^
@@ -1685,6 +1695,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||solidkettle.com^
 ||solidmeadow.biz^
 ||solidmeadow.org^
+||solidvalley.me^
+||solidvalley.pro^
 ||solisnote.study^
 ||soreferret.com^
 ||spaceaster.com^
@@ -1862,6 +1874,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||walrustrail.com^
 ||walrusviolet.com^
 ||warmbird.mobi^
+||warmcoyote.com^
 ||warmflag.me^
 ||warmflag.pro^
 ||warmiris.com^
