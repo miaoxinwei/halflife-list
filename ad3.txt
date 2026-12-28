@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: /bogP1Fmjem93E+eKsH/Hw
+! Checksum: PuRWmYOqSMIrS7p9DnfL8Q
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612281309
-! Last Modified: 2026年12月28日 13:09
+! Version: 202612282346
+! Last Modified: 2026年12月28日 23:46
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1460,6 +1460,12 @@ newduba.cn###jq_youxi
 ||1ea6hxuvxo.com^
 ||graduation34.com^
 ||aiyangquans8.cn^
+||csowgaef7f.com^
+||hoeishbniy.icu^
+||lpiiqi.cn^
+||nw5di44rrt.com^
+||9skt5zqres.com^
+||h2qusyzac3.com^
 ||slm8e8bqh.com^
 ||heqghz3kw.com^
 ||historical18.com^
@@ -32443,6 +32449,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||t.seesaa.net^
 ||tag.cribnotes.jp^
 ||tag.eisa.mercari.com^
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||targeting.focas.jp^
 ||tetori-colorme.com/share/js/tracking.js
