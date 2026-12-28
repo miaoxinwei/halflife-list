@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: sSwNSJLs6gvnChj3uUIeKw
+! Checksum: cSbmhMx72CneJEBaRvFliA
 ! Title: edentwCustom
 ! Expires: 12 hours
-! Version: 202612280556
-! Last Modified: 2026年12月28日 05:56
+! Version: 202612281309
+! Last Modified: 2026年12月28日 13:09
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1271,6 +1271,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||lakeacorn.mobi^
 ||lakeacorn.pro^
 ||lakemoss.info^
+||lakewaterfall.mobi^
+||lakewaterfall.pro^
 ||larklilac.com^
 ||larkocean.com^
 ||larkthunder.me^
@@ -1628,6 +1630,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||scareduntil.com^
 ||scientificfor.com^
 ||scowlswitchmore.com^
+||sealbloom.com^
 ||sealotus.info^
 ||secretnot.com^
 ||secretvelvety.com^
@@ -1947,6 +1950,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||youngbonnet.com^
 ||youngcrayon.me^
 ||youngdawn.com^
+||youngpencil.pro^
 ||yowzabrr.com^
 ||yowzagently.com^
 ||yumhusk.com^
