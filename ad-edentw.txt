@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: zq1z4JXQqhj5AYdZx5g2Vg
+! Checksum: FQFk4jGT8Vop0VOgBNKf8Q
 ! Title: edentwCustom
 ! Expires: 12 hours
-! Version: 202701010713
-! Last Modified: 2027年01月01日 07:13
+! Version: 202701011345
+! Last Modified: 2027年01月01日 13:45
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -647,6 +647,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||awarehill.mobi^
 ||awareroad.info^
 ||awaretomato.com^
+||awesomeagate.pro^
 ||awesomedahlia.com^
 ||awesomegarden.mobi^
 ||awesomemusic.org^
@@ -761,6 +762,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||bubblygalaxy.com^
 ||bubblygrain.biz^
 ||bubblyharbor.com^
+||bubblymouse.com^
 ||bubblynest.biz^
 ||bubblynest.info^
 ||bubblynest.mobi^
@@ -1602,6 +1604,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||positivemarble.me^
 ||positivepalm.com^
 ||positivepond.com^
+||possumcloud.pro^
+||possumheath.com^
 ||possumleaf.com^
 ||possumocean.com^
 ||prettykite.com^
@@ -1744,6 +1748,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||shrillypants.com^
 ||similaroof.com^
 ||simpleaura.mobi^
+||simpleflax.com^
 ||simplesnow.pro^
 ||sinceaware.com^
 ||sincedialover.com^
@@ -1836,6 +1841,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||stiffpast.com^
 ||stoneaster.com^
 ||stonepeak.me^
+||stonetrail.pro^
 ||stonewillow.biz^
 ||strictlybeneath.com^
 ||stronganise.me^
