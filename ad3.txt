@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: DiXLaZIMs1MxFyKfADnFmw
+! Checksum: Lwn+GJpXfj7OfQXWvRWf/A
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202701020719
-! Last Modified: 2027年01月02日 07:19
+! Version: 202701021311
+! Last Modified: 2027年01月02日 13:11
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1462,6 +1462,16 @@ newduba.cn###jq_youxi
 ||j7yfj0pn6.com^
 ||5e0styd60.com^
 ||jko6qst83.com^
+||volleyball23.com^
+||4bok1v7uyl.com^
+||rxlgipcdhx.com^
+||zrvdweb.com^
+||hbx1hkoqfd.com^
+||vehhceqruj.icu^
+||l4h6qk1xku.com^
+||s6jjsr6ou4.com^
+||16semiaoym.com^
+||55rkctdqnl.com^
 ||x9flmz1gp.com^
 ||mg2pevzr4.com^
 ||directory88.com^
@@ -30142,6 +30152,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
@@ -30281,6 +30292,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||prod.empathy.co/public/visit
 ||prod.ew.srp.navigacloud.com^
 ||prod.fennec.atp.fox^
+||prod.pyxis.atp.fox^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
 ||propps.com/v1/referrer/
 ||propsid.b-cdn.net^
@@ -30735,6 +30747,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||storage.syncmedia.io/libs/sm_capture_
 ||stormgate.production.raptive.com^
 ||stream-log.dditscdn.com^
+||stream.sociofyme.com^
 ||streamads.com/view?
 ||streamate.icfcdn.com/dist/getPerformanceMetrics.$script
 ||streamoptim.com/log.js
@@ -34094,6 +34107,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||lg.com/m5vgrhz/
 ||lg.com/t54xgrj/
 ||lgforbes.akamaized.net/rtblog.php?
+||libertycity.net/js/2fa/fp.min.js
 ||libhunt.com/api/ahoy/event
 ||librato-collector.genius.com^
 ||lightstep.medium.systems^*/reports
@@ -72251,6 +72265,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||sncf-connect.com/bff/api/v1/t/events
 ||sofoot.com/home/stats
 ||space-blogs.net/include/counter/
+||sst.gocar.be^
 ||sstm.sport2000.fr^
 ||sta.wawacity.
 ||sta.zone-telechargement.
